@@ -1,0 +1,37 @@
+Problem
+
+Traditional desktops are:
+
+Mouse-heavy
+Fatiguing
+Not designed for touchless or accessibility-first interaction
+Gestures exist, but they’re gimmicky and inconsistent.
+
+
+Solution
+
+AuraOS is a gesture-first interaction layer for Windows 11 that:
+
+Maps natural hand movements to desktop actions
+Uses a reduced active area to avoid fatigue
+Separates intent, action, and context cleanly
+It behaves like a phone, not a magic trick.
+
+
+Why it’s different
+
+Phone-style scrolling with proper release + inertia
+Intent-based gesture resolution (not raw movement)
+
+
+
+Resume Section:-
+AuraOS – Gesture-Based Desktop Interaction System
+
+Technologies: Python, Computer Vision, OpenCV, MediaPipe, PyAutoGUI, Windows 11
+
+Developed a gesture-based desktop interaction system enabling cursor movement, clicking, and scrolling using real-time hand tracking
+Implemented intent-based gesture recognition to distinguish between movement, click, and scroll actions
+Designed phone-style scrolling with release detection and inertia to prevent accidental input during hand repositioning
+Optimized gesture active area mapping to reduce user fatigue and improve interaction accuracy
+Structured the application using modular components for gesture input, intent resolution, and OS-level action execution
